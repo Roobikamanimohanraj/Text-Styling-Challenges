@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Styling Challenges</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f0f0f0;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+      }
+      .shadow-text {
+        font-size: 36px;
+        font-weight: bold;
+        color: #333;
+        text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+      }
+      .gradient-text {
+        font-size: 36px;
+        font-weight: bold;
+        background: linear-gradient(90deg, #ff7eb3, #ff758c);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .outline-text {
+        font-size: 36px;
+        font-weight: bold;
+        color: white;
+        text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000,
+          2px 2px 0 #000;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shadow-text">Hello everyone</div>
+
+    <div class="gradient-text">This is Ruby</div>
+
+    <div class="outline-text">Text Outline</div>
+  </body>
+</html>
